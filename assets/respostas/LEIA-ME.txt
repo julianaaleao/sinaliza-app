@@ -14,7 +14,7 @@ Arquivos que o app usa (definidos em lib/frases.dart):
     nao_estou_bem_juliana.gif / nao_estou_bem_joao.gif    "Não estou bem"
 
   Qual seu nome?
-    meu_nome_juliana.gif                                  "Meu nome é..." (falta o do João)
+    meu_nome_juliana.gif / meu_nome_arlete.gif            "Meu nome é..." (Juliana e prof.ª Arlete)
     nao_entendi_juliana.gif / nao_entendi_joao.gif        "Não entendi"
 
   Onde é o banheiro?
@@ -24,6 +24,8 @@ Arquivos que o app usa (definidos em lib/frases.dart):
 
   Quanto custa?
     gratis_juliana.gif / gratis_joao.gif                  "É de graça"
+    espera_chamar_alguem_arlete.gif                       "Espera um pouco, vou chamar alguém"
+                                                          (prof.ª Arlete; também em "Onde é o banheiro?")
 
   Que horas são?
     uma_hora_juliana.gif                                  "É 1 hora" (só a Juliana)

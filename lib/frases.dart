@@ -31,22 +31,29 @@ Resposta _dos2(String texto, String nome) =>
 final _naoSei = _dos2('Não sei', 'nao_sei');
 final _naoEntendi = _dos2('Não entendi', 'nao_entendi');
 
+// Gravada pela professora Arlete, intérprete de LIBRAS
+const _esperaChamar = Resposta(
+    'Espera um pouco, vou chamar alguém', ['espera_chamar_alguem_arlete.gif']);
+
 final List<Frase> frases = [
   Frase('OLA_TUDO_BEM', 'Olá, tudo bem?', [
     _dos2('Estou bem', 'estou_bem'),
     _dos2('Não estou bem', 'nao_estou_bem'),
   ]),
   Frase('QUAL_SEU_NOME', 'Qual seu nome?', [
-    const Resposta('Meu nome é...', ['meu_nome_juliana.gif']),
+    // Juliana e a professora Arlete
+    const Resposta('Meu nome é...', ['meu_nome_juliana.gif', 'meu_nome_arlete.gif']),
     _naoEntendi,
   ]),
   Frase('ONDE_BANHEIRO', 'Onde é o banheiro?', [
     _dos2('À direita', 'direita'),
     _dos2('À esquerda', 'esquerda'),
+    _esperaChamar,
     _naoSei,
   ]),
   Frase('QUANTO_CUSTA', 'Quanto custa?', [
     _dos2('É de graça', 'gratis'),
+    _esperaChamar,
     _naoSei,
   ]),
   Frase('QUE_HORAS', 'Que horas são?', [
@@ -58,8 +65,8 @@ final List<Frase> frases = [
   ]),
 ];
 
-// Alterna Juliana e João a cada resposta mostrada (em qualquer frase),
-// começando por um dos dois ao acaso. Assim os dois aparecem o mesmo
+// Alterna as pessoas a cada resposta mostrada (em qualquer frase),
+// começando por uma delas ao acaso. Assim todos aparecem o mesmo
 // número de vezes, mesmo quando cada resposta é tocada uma vez só.
 int _proximaPessoa = Random().nextInt(2);
 
