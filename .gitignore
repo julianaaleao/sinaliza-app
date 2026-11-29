@@ -52,3 +52,5 @@ backend/modelo/modelo_lstm.h5
 backend/testes_app/
 # Arquivos temporários do Word
 ~$*
+relatorio_tg/
+docs/
